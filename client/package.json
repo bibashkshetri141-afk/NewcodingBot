@@ -1,0 +1,13 @@
+{
+  "name": "book-client",
+  "version": "1.0.0",
+  "description": "Client for Book Management System",
+  "scripts": {
+    "start": "npx http-server . -p 8080",
+    "test": "testcafe chrome tests/"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "testcafe": "^3.3.0"
+  }
+}
